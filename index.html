@@ -239,7 +239,7 @@
            BOTTOM TRAY OF THE HEART-SHAPED CHOCOLATE BOX
            ===================================================== -->
       <div class="layer box-base" aria-hidden="false">
-        <svg viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open heart-shaped chocolate box containing a card that says Save the date, 24th of September. We're getting married.">
+        <svg viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open heart-shaped chocolate box containing a card that says Save the date 24th of September 2027 we're getting married - in Ghent">
           <defs>
             <!-- Inner heart clip path so the card & interior sit neatly inside -->
             <clipPath id="innerHeartClip">
@@ -309,8 +309,8 @@
                 <text x="220" y="204" text-anchor="middle" class="card-text-sub" style="font-size: 10.5px; letter-spacing: 0.14em;">
                   2027
                 </text>
-                <text x="220" y="224" text-anchor="middle" class="card-text-sub" style="font-size: 11px;">
-                  We&rsquo;re getting married
+                <text x="220" y="224" text-anchor="middle" class="card-text-sub" style="font-size: 10px; letter-spacing: 0.06em;">
+                  we&rsquo;re getting married - in Ghent
                 </text>
               </g>
             </g>
@@ -584,6 +584,9 @@
         offsetY = 0;
         hasInteracted = false;
         hasRevealed = false;
+
+        // Hide the "Close the box" button again once the box is closed
+        resetBtn.classList.remove('is-visible');
 
         boxContainer.classList.remove('is-revealed');
         heartsBurst.innerHTML = '';
